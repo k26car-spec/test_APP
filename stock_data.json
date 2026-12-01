@@ -1,204 +1,204 @@
 {
-  "lastUpdate": "2026/11/30 08:49:45",
-  "totalCapital": 405612.12,
+  "lastUpdate": "2026/12/01 16:24:39",
+  "totalCapital": NaN,
   "stocks": [
     {
       "code": "2330",
-      "price": 2280.0,
+      "price": NaN,
       "K": 65.4,
-      "D": 49.9,
+      "D": 55.1,
       "vol": 5840,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 133152.0
+      "marketVal": NaN
     },
     {
       "code": "2454",
-      "price": 3995.0,
+      "price": NaN,
       "K": 60.3,
-      "D": 51.6,
+      "D": 54.5,
       "vol": 3210,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 128239.5
+      "marketVal": NaN
     },
     {
       "code": "2317",
-      "price": 227.5,
+      "price": NaN,
       "K": 59.1,
-      "D": 39.5,
+      "D": 46.0,
       "vol": 4920,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 11193.0
+      "marketVal": NaN
     },
     {
       "code": "2412",
-      "price": 165.0,
+      "price": NaN,
       "K": 48.5,
-      "D": 50.6,
+      "D": 49.9,
       "vol": 2980,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 4917.0
+      "marketVal": NaN
     },
     {
       "code": "2881",
-      "price": 141.0,
+      "price": NaN,
       "K": 44.2,
-      "D": 38.0,
+      "D": 40.0,
       "vol": 3850,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 5428.5
+      "marketVal": NaN
     },
     {
       "code": "2303",
-      "price": 91.6,
+      "price": NaN,
       "K": 49.4,
-      "D": 39.5,
+      "D": 42.8,
       "vol": 4120,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 3773.92
+      "marketVal": NaN
     },
     {
       "code": "2609",
-      "price": 55.7,
+      "price": NaN,
       "K": 38.5,
-      "D": 37.1,
+      "D": 37.5,
       "vol": 3200,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 1782.4
+      "marketVal": NaN
     },
     {
       "code": "2882",
-      "price": 104.5,
+      "price": NaN,
       "K": 50.1,
-      "D": 44.3,
+      "D": 46.2,
       "vol": 3500,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 3657.5
+      "marketVal": NaN
     },
     {
       "code": "2891",
-      "price": 68.8,
-      "K": 38.9,
-      "D": 37.3,
+      "price": NaN,
+      "K": 38.8,
+      "D": 37.8,
       "vol": 4000,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 2752.0
+      "marketVal": NaN
     },
     {
       "code": "2382",
-      "price": 277.5,
+      "price": NaN,
       "K": 69.8,
-      "D": 53.7,
+      "D": 59.1,
       "vol": 3100,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 8602.5
+      "marketVal": NaN
     },
     {
       "code": "2308",
-      "price": 1165.0,
+      "price": NaN,
       "K": 71.4,
-      "D": 52.8,
+      "D": 59.0,
       "vol": 1200,
       "chip": "白柱",
       "ctrl": 0,
       "trend": "洗盤",
-      "marketVal": 13980.0
+      "marketVal": NaN
     },
     {
       "code": "3711",
-      "price": 563.0,
+      "price": NaN,
       "K": 58.6,
-      "D": 39.6,
+      "D": 45.9,
       "vol": 2800,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 15764.0
+      "marketVal": NaN
     },
     {
       "code": "2887",
-      "price": 34.8,
+      "price": NaN,
       "K": 38.9,
-      "D": 35.5,
+      "D": 36.6,
       "vol": 3600,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 1252.8
+      "marketVal": NaN
     },
     {
       "code": "3037",
-      "price": 710.0,
+      "price": NaN,
       "K": 64.9,
-      "D": 41.4,
+      "D": 49.2,
       "vol": 3000,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 21300.0
+      "marketVal": NaN
     },
     {
       "code": "3034",
-      "price": 456.5,
+      "price": NaN,
       "K": 54.8,
-      "D": 38.2,
+      "D": 43.7,
       "vol": 3200,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 14608.0
+      "marketVal": NaN
     },
     {
       "code": "6770",
-      "price": 53.7,
+      "price": NaN,
       "K": 64.6,
-      "D": 46.2,
+      "D": 52.3,
       "vol": 2000,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 1074.0
+      "marketVal": NaN
     },
     {
       "code": "2368",
-      "price": 1020.0,
+      "price": NaN,
       "K": 77.5,
-      "D": 59.0,
+      "D": 65.2,
       "vol": 2800,
       "chip": "白柱",
       "ctrl": 0,
       "trend": "洗盤",
-      "marketVal": 28560.0
+      "marketVal": NaN
     },
     {
       "code": "8081",
-      "price": 223.0,
+      "price": NaN,
       "K": 79.1,
-      "D": 62.4,
+      "D": 67.9,
       "vol": 2500,
       "chip": "白柱",
       "ctrl": 0,
       "trend": "洗盤",
-      "marketVal": 5575.0
+      "marketVal": NaN
     }
   ],
   "fubonGuard": [
