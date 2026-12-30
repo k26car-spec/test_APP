@@ -1,177 +1,177 @@
 {
-  "lastUpdate": "2026/12/29 07:31:48",
-  "totalCapital": 370238.31,
+  "lastUpdate": "2026/12/30 06:58:01",
+  "totalCapital": 373234.9,
   "stocks": [
     {
       "code": "2330",
-      "price": 2140.0,
-      "K": 67.2,
-      "D": 61.1,
+      "price": 2175.0,
+      "K": 72.2,
+      "D": 64.8,
       "vol": 5840,
-      "chip": "青柱",
-      "ctrl": 1,
-      "trend": "吸籌中",
-      "marketVal": 124976.0
+      "chip": "白柱",
+      "ctrl": 0,
+      "trend": "洗盤",
+      "marketVal": 127020.0
     },
     {
       "code": "2454",
-      "price": 3675.0,
-      "K": 57.3,
-      "D": 54.4,
+      "price": 3720.0,
+      "K": 59.5,
+      "D": 56.1,
       "vol": 3210,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 117967.5
+      "marketVal": 119412.0
     },
     {
       "code": "2317",
-      "price": 229.0,
-      "K": 87.0,
-      "D": 78.1,
+      "price": 225.5,
+      "K": 83.8,
+      "D": 80.0,
       "vol": 4920,
       "chip": "藍柱",
       "ctrl": -2,
       "trend": "高位出貨",
-      "marketVal": 11266.8
+      "marketVal": 11094.6
     },
     {
       "code": "2412",
-      "price": 172.0,
-      "K": 48.5,
-      "D": 54.6,
+      "price": 175.0,
+      "K": 65.7,
+      "D": 58.3,
       "vol": 2980,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 5125.6
+      "marketVal": 5215.0
     },
     {
       "code": "2881",
-      "price": 126.5,
-      "K": 62.7,
-      "D": 60.9,
+      "price": 128.0,
+      "K": 62.1,
+      "D": 61.3,
       "vol": 3850,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 4870.25
+      "marketVal": 4928.0
     },
     {
       "code": "2303",
-      "price": 84.8,
-      "K": 55.0,
-      "D": 53.5,
+      "price": 84.0,
+      "K": 51.0,
+      "D": 52.7,
       "vol": 4120,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 3493.76
+      "marketVal": 3460.8
     },
     {
       "code": "2609",
-      "price": 61.0,
-      "K": 87.9,
-      "D": 82.4,
+      "price": 62.5,
+      "K": 91.9,
+      "D": 85.6,
       "vol": 3200,
       "chip": "藍柱",
       "ctrl": -2,
       "trend": "高位出貨",
-      "marketVal": 1952.0
+      "marketVal": 2000.0
     },
     {
       "code": "2882",
-      "price": 94.3,
-      "K": 70.9,
-      "D": 67.8,
+      "price": 94.7,
+      "K": 66.3,
+      "D": 67.3,
       "vol": 3500,
-      "chip": "白柱",
-      "ctrl": 0,
-      "trend": "洗盤",
-      "marketVal": 3300.5
-    },
-    {
-      "code": "2891",
-      "price": 57.4,
-      "K": 69.9,
-      "D": 52.9,
-      "vol": 4000,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 2296.0
+      "marketVal": 3314.5
+    },
+    {
+      "code": "2891",
+      "price": 58.3,
+      "K": 77.2,
+      "D": 61.0,
+      "vol": 4000,
+      "chip": "白柱",
+      "ctrl": 0,
+      "trend": "洗盤",
+      "marketVal": 2332.0
     },
     {
       "code": "2382",
-      "price": 292.0,
-      "K": 91.8,
-      "D": 84.4,
+      "price": 289.0,
+      "K": 86.5,
+      "D": 85.1,
       "vol": 3100,
       "chip": "藍柱",
       "ctrl": -2,
       "trend": "高位出貨",
-      "marketVal": 9052.0
+      "marketVal": 8959.0
     },
     {
       "code": "2308",
-      "price": 1100.0,
-      "K": 72.5,
-      "D": 62.9,
+      "price": 1090.0,
+      "K": 73.0,
+      "D": 66.3,
       "vol": 1200,
       "chip": "白柱",
       "ctrl": 0,
       "trend": "洗盤",
-      "marketVal": 13200.0
+      "marketVal": 13080.0
     },
     {
       "code": "3711",
-      "price": 520.0,
-      "K": 57.3,
-      "D": 55.5,
+      "price": 514.0,
+      "K": 51.6,
+      "D": 54.2,
       "vol": 2800,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 14560.0
+      "marketVal": 14392.0
     },
     {
       "code": "2887",
-      "price": 31.65,
-      "K": 84.8,
-      "D": 74.2,
+      "price": 31.5,
+      "K": 83.0,
+      "D": 77.1,
       "vol": 3600,
       "chip": "藍柱",
       "ctrl": -2,
       "trend": "高位出貨",
-      "marketVal": 1139.4
+      "marketVal": 1134.0
     },
     {
       "code": "3037",
-      "price": 608.0,
-      "K": 37.2,
-      "D": 35.4,
+      "price": 631.0,
+      "K": 44.7,
+      "D": 38.5,
       "vol": 3000,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 18240.0
+      "marketVal": 18930.0
     },
     {
       "code": "3034",
-      "price": 448.0,
-      "K": 54.7,
-      "D": 51.4,
+      "price": 439.5,
+      "K": 46.4,
+      "D": 49.7,
       "vol": 3200,
       "chip": "青柱",
       "ctrl": 1,
       "trend": "吸籌中",
-      "marketVal": 14336.0
+      "marketVal": 14064.0
     },
     {
       "code": "6770",
       "price": 47.9,
-      "K": 59.9,
-      "D": 54.6,
+      "K": 57.3,
+      "D": 55.5,
       "vol": 2000,
       "chip": "青柱",
       "ctrl": 1,
@@ -180,25 +180,25 @@
     },
     {
       "code": "2368",
-      "price": 639.0,
-      "K": 30.0,
-      "D": 28.8,
+      "price": 622.0,
+      "K": 29.9,
+      "D": 29.1,
       "vol": 2800,
       "chip": "紅柱",
       "ctrl": 3,
       "trend": "吸籌積極",
-      "marketVal": 17892.0
+      "marketVal": 17416.0
     },
     {
       "code": "8081",
-      "price": 224.5,
-      "K": 84.7,
-      "D": 78.6,
+      "price": 221.0,
+      "K": 75.2,
+      "D": 77.5,
       "vol": 2500,
-      "chip": "藍柱",
-      "ctrl": -2,
-      "trend": "高位出貨",
-      "marketVal": 5612.5
+      "chip": "白柱",
+      "ctrl": 0,
+      "trend": "洗盤",
+      "marketVal": 5525.0
     }
   ],
   "fubonGuard": [
